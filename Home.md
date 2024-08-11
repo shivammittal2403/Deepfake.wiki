@@ -52,5 +52,7 @@ Open Source & Resources:
 3. [Artvy AI Tools](https://www.artvy.ai/ai-tools/deepartio): Access a collection of AI tools for creative projects, including deepfake generation.
 
 4. [Imagewith.ai](https://www.imagewith.ai/): AI-powered tools for image creation and enhancement.
+ 
+5. [Disrupting Deepfakes](https://github.com/natanielruiz/disrupting-deepfakes.git): Explore this GitHub repository by Nataniel Ruiz, which focuses on disrupting and mitigating the impact of deepfakes. It offers tools and techniques for detecting and countering deepfake technology.
 
----
+6. [ReFacer](https://github.com/xaviviro/refacer.git): Discover this GitHub repository by Xavi Viro, featuring ReFacer—a tool designed for face-swapping and deepfake applications. The repository includes code and resources for advanced face manipulation using deep learning techniques.
